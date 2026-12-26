@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yixin (Kevin) Mao — Architecture Portfolio</title>
+  <meta name="description" content="Architecture portfolio of Yixin (Kevin) Mao, Master of Architecture candidate at the University of Toronto John H. Daniels Faculty of Architecture.">
+  <meta property="og:title" content="Yixin (Kevin) Mao — Architecture Portfolio">
+  <meta property="og:description" content="Selected architectural works, urban research, physical modeling, and digital fabrication (2022–2026).">
+  <meta property="og:type" content="website">
+
+  <!-- Architectural Monograph Typography (with graceful system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Kevin Mao Home">
+        <span class="brand-mark" id="brand-monogram">YM</span>
+        <span class="brand-text">
+          <strong id="brand-name">Yixin (Kevin) Mao</strong>
+          <span class="mono-meta">Architecture · Toronto</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#works">Works</a>
+        <a href="#practice">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a id="nav-resume-link" href="Kevin Mao Resume.pdf" target="_blank" rel="noopener" class="nav-cta">
+          Resume PDF <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono-meta" id="hero-availability"></span>
+          </div>
+
+          <h1 class="hero-title" id="hero-headline"></h1>
+          <p class="hero-subtitle" id="hero-school"></p>
+          <p class="hero-intro" id="hero-intro"></p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">Explore Selected Works</a>
+            <a id="hero-portfolio-pdf" href="Kevin Mao portfolio.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+              Full Portfolio PDF <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <dl class="hero-specs" aria-label="Quick credentials">
+            <div>
+              <dt>Degree</dt>
+              <dd>Master of Architecture (2026)</dd>
+            </div>
+            <div>
+              <dt>Institution</dt>
+              <dd>University of Toronto</dd>
+            </div>
+            <div>
+              <dt>Core Software</dt>
+              <dd>Revit · Rhino · Grasshopper</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd id="hero-location">Toronto, Canada</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="architectural-frame">
+            <div class="axis-rule axis-top" aria-hidden="true"></div>
+            <div class="axis-rule axis-left" aria-hidden="true"></div>
+            <img
+              id="hero-image"
+              src="assets/profile/studio-model.webp"
+              alt="Kevin Mao assembling an architectural physical model"
+              width="1024"
+              height="1024"
+              fetchpriority="high"
+            >
+            <div class="frame-stamp" aria-hidden="true">
+              <span>YIXIN MAO</span>
+              <span>2021 — 2026</span>
+            </div>
+          </div>
+          <figcaption class="mono-meta" id="hero-image-caption"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Selected Works Section -->
+    <section class="section works-section" id="works" aria-labelledby="works-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-index mono-meta">01 / SELECTED WORKS (2022–2026)</p>
+            <h2 id="works-heading" class="section-title">Selected Projects &amp; Research</h2>
+          </div>
+          <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by discipline"></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Practice / Professional Experience Section -->
+    <section class="section practice-section" id="practice" aria-labelledby="practice-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-index mono-meta">02 / EXPERIENCE</p>
+            <h2 id="practice-heading" class="section-title">Professional Experience</h2>
+          </div>
+          <p class="section-aside">
+            Internship work across civic, transit, hospitality, and urban planning projects.
+          </p>
+        </div>
+
+        <div class="experience-list" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- About, Education, Honors & Skills Section -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-index mono-meta">03 / ABOUT &amp; RESUME</p>
+            <h2 id="about-heading" class="section-title">About Kevin Mao</h2>
+          </div>
+          <div class="about-downloads">
+            <a id="about-resume-pdf" href="Kevin Mao Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+              Download Resume PDF <span aria-hidden="true">↗</span>
+            </a>
+            <a id="about-portfolio-pdf" href="Kevin Mao portfolio.pdf" target="_blank" rel="noopener" class="btn btn-ghost">
+              Download Full Portfolio PDF <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-portrait-col">
+            <figure class="portrait-card">
+              <img
+                id="about-portrait"
+                src="assets/profile/portrait.webp"
+                alt="Portrait of Yixin (Kevin) Mao"
+                width="1000"
+                height="1409"
+                loading="lazy"
+              >
+              <figcaption class="portrait-meta">
+                <strong id="about-name">Yixin (Kevin) Mao</strong>
+                <span class="mono-meta" id="about-languages">English · Mandarin</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="about-bio-col">
+            <div class="bio-paragraphs" id="bio-paragraphs"></div>
+
+            <div class="cv-columns">
+              <div class="cv-block">
+                <h3 class="cv-heading">Education</h3>
+                <div class="cv-list" id="education-list"></div>
+              </div>
+
+              <div class="cv-block">
+                <h3 class="cv-heading">Honors &amp; Competitions</h3>
+                <div class="cv-list" id="honors-list"></div>
+              </div>
+            </div>
+
+            <div class="skills-panel">
+              <div class="skill-group">
+                <h3 class="cv-heading">Software</h3>
+                <ul class="tag-list" id="skills-digital"></ul>
+              </div>
+              <div class="skill-group">
+                <h3 class="cv-heading">Fabrication &amp; Craft</h3>
+                <ul class="tag-list" id="skills-fabrication"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Networking Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <div class="contact-lead">
+          <p class="section-index mono-meta">04 / CONTACT</p>
+          <h2 id="contact-heading" class="contact-title">Get in Touch</h2>
+          <p class="contact-note">
+            Available for full-time architectural designer roles in Canada and the US. Feel free to email or call to connect.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-row">
+            <span class="mono-meta">Email</span>
+            <div class="contact-value-group">
+              <a id="contact-email-link" href="mailto:kevinmao2003@gmail.com" class="contact-link">kevinmao2003@gmail.com</a>
+              <button type="button" class="copy-btn" id="copy-email-btn">Copy</button>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="mono-meta">Phone</span>
+            <a id="contact-phone-link" href="tel:+16478633506" class="contact-link">+1 (647) 863-3506</a>
+          </div>
+
+          <div class="contact-row">
+            <span class="mono-meta">Location</span>
+            <span id="contact-address" class="contact-static">Toronto, Canada · Open to Relocation (Canada &amp; US)</span>
+          </div>
+
+          <div class="contact-row" id="social-links-row" hidden>
+            <span class="mono-meta">Social</span>
+            <div class="social-links" id="social-links"></div>
+          </div>
+
+          <div class="contact-actions">
+            <a id="contact-portfolio-pdf" href="Kevin Mao portfolio.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+              View Full Portfolio (PDF)
+            </a>
+            <a id="contact-resume-pdf" href="Kevin Mao Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+              View Resume (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono-meta">© <span id="footer-year">2026</span> Yixin (Kevin) Mao · University of Toronto</p>
+      <p class="mono-meta" id="footer-coords">43.6532° N, 79.3832° W</p>
+    </div>
+  </footer>
+
+  <!-- Project Monograph Modal Dialog (Native <dialog> per Modern Web Guidance) -->
+  <dialog id="project-dialog" class="project-dialog" closedby="any" aria-labelledby="dialog-project-title">
+    <div class="dialog-topbar">
+      <div class="dialog-topbar-meta">
+        <span class="mono-meta" id="dialog-project-number">01 / 08</span>
+        <span class="mono-meta" id="dialog-project-category">Architecture</span>
+      </div>
+      <div class="dialog-topbar-controls">
+        <button type="button" class="icon-btn" id="dialog-prev-btn" aria-label="Previous project">← Prev</button>
+        <button type="button" class="icon-btn" id="dialog-next-btn" aria-label="Next project">Next →</button>
+        <form method="dialog" class="inline-form">
+          <button type="submit" class="icon-btn close-btn" autofocus aria-label="Close project viewer">Close ✕</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="dialog-body" id="dialog-body">
+      <div class="dialog-header">
+        <h1 id="dialog-project-title" class="dialog-title"></h1>
+        <p id="dialog-project-subtitle" class="dialog-subtitle"></p>
+      </div>
+
+      <dl class="dialog-meta-grid" id="dialog-meta-grid"></dl>
+
+      <div class="dialog-narrative" id="dialog-narrative"></div>
+
+      <div class="dialog-plates-header">
+        <span class="mono-meta">DRAWINGS, MODELS &amp; PLATES</span>
+        <span class="mono-meta">Select any plate to inspect full screen</span>
+      </div>
+
+      <div class="dialog-plates" id="dialog-plates"></div>
+    </div>
+  </dialog>
+
+  <!-- Fullscreen Plate Inspection Lightbox -->
+  <dialog id="plate-lightbox" class="plate-lightbox" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="lightbox-topbar">
+      <p id="lightbox-caption" class="mono-meta"></p>
+      <div class="lightbox-controls">
+        <button type="button" class="icon-btn" id="lightbox-prev-btn" aria-label="Previous plate">←</button>
+        <button type="button" class="icon-btn" id="lightbox-next-btn" aria-label="Next plate">→</button>
+        <form method="dialog" class="inline-form">
+          <button type="submit" class="icon-btn close-btn" autofocus aria-label="Close plate viewer">✕</button>
+        </form>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </dialog>
+
+  <!-- Accessible live status toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Pure JavaScript: Data first, then clean renderer (works via double-click & GitHub Pages!) -->
+  <script src="data/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
